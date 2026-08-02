@@ -1,0 +1,8 @@
+Keyword,Medium Category,Emergency Category
+burst pipeline,water,flood_water_emergencies
+burst water pipe,water,water_supply_emergency
+damaged footpath,road,road_hazard
+deep pothole,road,road_hazard
+dirty tap water,water,water_supply_emergency
+pipeline leakage,water,water_supply_emergency
+waterlogging,drainage,flood_water_emergencies

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagar Connect</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #333;
+        }
+
+        .container {
+            max-width: 620px;
+            margin: 30px auto;
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #7a0970, #a61c9b);
+            padding: 30px 20px;
+            text-align: center;
+            color: #fff;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 22px;
+            letter-spacing: 0.5px;
+        }
+
+        .body {
+            padding: 28px;
+        }
+
+        .greeting {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .message {
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .card {
+            background: #fafafa;
+            border-radius: 10px;
+            padding: 20px;
+            border: 1px solid #eee;
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .label {
+            font-weight: 600;
+            color: #666;
+        }
+
+        .value {
+            color: #222;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .low {
+            background: #e0f7ec;
+            color: #1b7a4d;
+        }
+
+        .medium {
+            background: #fff4e5;
+            color: #b26a00;
+        }
+
+        .high {
+            background: #ffe5e5;
+            color: #c20000;
+        }
+
+        .image-box {
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .image-box img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        .footer {
+            background: #f1f1f1;
+            padding: 18px;
+            text-align: center;
+            font-size: 13px;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 10px;
+            }
+
+            .row {
+                flex-direction: column;
+                gap: 4px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <div class="header">
+            <h1>Nagar Connect</h1>
+        </div>
+
+        <!-- BODY -->
+        <div class="body">
+
+            <div class="greeting">
+                Hello <%= fullName %>,
+            </div>
+
+            <div class="message">
+                <%= message %>
+            </div>
+
+            <div class="card">
+
+                <% if (issueTitle) { %>
+                    <div class="row">
+                        <div class="label">Issue</div>
+                        <div class="value">
+                            <%= issueTitle %>
+                        </div>
+                    </div>
+                    <% } %>
+
+                        <% if (category) { %>
+                            <div class="row">
+                                <div class="label">Category</div>
+                                <div class="value">
+                                    <%= category %>
+                                </div>
+                            </div>
+                            <% } %>
+
+                                <% if (description) { %>
+                                    <div class="row">
+                                        <div class="label">Description</div>
+                                        <div class="value">
+                                            <%= description %>
+                                        </div>
+                                    </div>
+                                    <% } %>
+
+                                        <% if (location) { %>
+                                            <div class="row">
+                                                <div class="label">Location</div>
+                                                <div class="value">
+                                                    <%= location %>
+                                                </div>
+                                            </div>
+                                            <% } %>
+
+                                                <% if (priority) { %>
+                                                    <div class="row">
+                                                        <div class="label">Priority</div>
+                                                        <div class="value">
+                                                            <span class="badge <%= priority.toLowerCase() %>">
+                                                                <%= priority %>
+                                                            </span>
+                                                        </div>
+                                                    </div>
+                                                    <% } %>
+                                                        <% if (images && images.length> 0) { %>
+
+                                                            <div class="image-box">
+
+                                                                <% images.forEach(function(image) { %>
+
+                                                                    <div style="margin-bottom: 12px;">
+                                                                        <img src="<%= image %>" alt="Issue Image" />
+                                                                    </div>
+
+                                                                    <% }) %>
+
+                                                            </div>
+
+                                                            <% } %>
+
+            </div>
+
+            <p style="margin-top:20px;">
+                Thank you,<br>
+                <strong>Nagar Connect Team</strong>
+            </p>
+
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            If you have any questions, feel free to contact us.<br>
+            © 2026 Nagar Connect
+        </div>
+
+    </div>
+
+</body>
+
+</html>

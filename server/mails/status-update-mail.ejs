@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Issue Status Update — Nagar Connect</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #f4f6f9;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #333;
+        }
+
+        .container {
+            max-width: 620px;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1a2c5b, #1e3a7b);
+            padding: 30px 20px;
+            text-align: center;
+            color: #fff;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        .body {
+            padding: 28px;
+        }
+
+        .greeting {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .message {
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .card {
+            background: #fafafa;
+            border-radius: 10px;
+            padding: 20px;
+            border: 1px solid #eee;
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .label {
+            font-weight: 600;
+            color: #666;
+        }
+
+        .value {
+            color: #222;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .submitted {
+            background: #e8f1fb;
+            color: #1e3a7b;
+        }
+
+        .assigned {
+            background: #ede8fb;
+            color: #4a1e7b;
+        }
+
+        .in-progress {
+            background: #fff4e5;
+            color: #b26a00;
+        }
+
+        .resolved {
+            background: #e6f7ef;
+            color: #1a9463;
+        }
+
+        .closed {
+            background: #f1f1f1;
+            color: #555;
+        }
+
+        .status-box {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .arrow {
+            font-size: 20px;
+            color: #999;
+            margin: 0 10px;
+        }
+
+        .footer {
+            background: #f1f1f1;
+            padding: 18px;
+            text-align: center;
+            font-size: 13px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Nagar Connect</h1>
+            <p style="margin:6px 0 0;font-size:14px;opacity:0.85;">Issue Status Update</p>
+        </div>
+        <div class="body">
+            <div class="greeting">Hello <%= fullName %>,</div>
+            <div class="message">
+                Your reported issue has been updated by the municipality team.
+            </div>
+            <div class="card">
+                <div class="row">
+                    <div class="label">Issue</div>
+                    <div class="value">
+                        <%= issueTitle %>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="label">Category</div>
+                    <div class="value">
+                        <%= category %>
+                    </div>
+                </div>
+                <% if (location) { %>
+                    <div class="row">
+                        <div class="label">Location</div>
+                        <div class="value">
+                            <%= location %>
+                        </div>
+                    </div>
+                    <% } %>
+                        <div class="row">
+                            <div class="label">Department</div>
+                            <div class="value">
+                                <%= department %>
+                            </div>
+                        </div>
+                        <% if (assignedTo) { %>
+                            <div class="row">
+                                <div class="label">Assigned To</div>
+                                <div class="value">
+                                    <%= assignedTo %>
+                                </div>
+                            </div>
+                            <% } %>
+                                <div class="status-box">
+                                    <span class="badge <%= previousStatus.toLowerCase().replace(' ','-') %>">
+                                        <%= previousStatus %>
+                                    </span>
+                                    <span class="arrow">→</span>
+                                    <span class="badge <%= newStatus.toLowerCase().replace(' ','-') %>">
+                                        <%= newStatus %>
+                                    </span>
+                                </div>
+                                <% if (remark) { %>
+                                    <div class="row">
+                                        <div class="label">Remark</div>
+                                        <div class="value">
+                                            <%= remark %>
+                                        </div>
+                                    </div>
+                                    <% } %>
+            </div>
+            <p style="margin-top:20px;">
+                Thank you for using Nagar Connect.<br />
+                <strong>Nagar Connect Team</strong>
+            </p>
+        </div>
+        <div class="footer">
+            © 2026 Nagar Connect. All rights reserved.
+        </div>
+    </div>
+</body>
+
+</html>

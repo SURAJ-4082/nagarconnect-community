@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary */
+  --navy-dark: #1a2c5b;
+  --navy-mid: #1e3a7b;
+  --blue-light: #d0e4f7;
+  --blue-pale: #e8f1fb;
+
+  /* Accent */
+  --green-main: #2db67d;
+  --green-dark: #1a9463;
+  --green-light: #e6f7ef;
+
+  /* Status */
+  --amber: #f59e0b;
+  --blue-status: #3b82f6;
+  --green-status: #10b981;
+
+  /* Neutral */
+  --text-dark: #111827;
+  --text-body: #374151;
+  --text-muted: #6b7280;
+  --bg-card: #f3f4f6;
+  --white: #ffffff;
+}
+
+/* DARK MODE */
+
+.dark {
+  --navy-dark: #0f172a;
+  --navy-mid: #1e293b;
+  --blue-light: #111827;
+  --blue-pale: #020617;
+
+  --green-main: #34d399;
+  --green-dark: #10b981;
+  --green-light: #064e3b;
+
+  --amber: #f59e0b;
+  --blue-status: #60a5fa;
+  --green-status: #34d399;
+
+  --text-dark: #f9fafb;
+  --text-body: #e5e7eb;
+  --text-muted: #9ca3af;
+  --bg-card: #111827;
+  --white: #1f2937;
+}
+
+@layer components {
+  .input {
+    @apply w-full px-4 py-2 rounded-lg border outline-none focus:ring-2 focus:ring-navyMid;
+
+    background: var(--white);
+    color: var(--text-dark);
+    border-color: #d1d5db;
+  }
+
+  .dark .input {
+    border-color: #374151;
+  }
+}
+
+/* Base */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--blue-pale);
+  color: var(--text-body);
+  font-family: system-ui, sans-serif;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}

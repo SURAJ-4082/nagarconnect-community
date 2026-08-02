@@ -1,0 +1,48 @@
+Keyword,Categories,Count
+loose paving blocks,"road, parks_recreation",2
+broken paving blocks,"road, parks_recreation",2
+damaged speed breaker,"road, traffic",2
+broken speed breaker,"road, traffic",2
+missing lane marking,"road, traffic",2
+faded lane marking,"road, traffic",2
+missing zebra crossing,"road, traffic",2
+damaged retaining wall,"road, public_infrastructure",2
+roadside erosion,"road, environment",2
+road waterlogging,"road, drainage",2
+water stagnation,"drainage, public_health",2
+stagnant water,"drainage, public_health",2
+standing water,"drainage, public_health",2
+drain smell,"drainage, public_health",2
+sewer smell,"drainage, public_health",2
+wastewater leakage,"drainage, public_health",2
+public tap not working,"water, public_infrastructure",2
+broken public tap,"water, public_infrastructure",2
+damaged public tap,"water, public_infrastructure",2
+plastic litter,"garbage, environment",2
+construction waste,"garbage, environment",2
+construction debris,"garbage, environment",2
+food waste accumulation,"garbage, public_health",2
+cow dung on road,"garbage, public_health",2
+foul smell,"garbage, public_health",2
+unsanitary condition,"garbage, public_health",2
+dirty roadside,"garbage, public_health",2
+broken park bench,"public_infrastructure, parks_recreation",2
+damaged park bench,"public_infrastructure, parks_recreation",2
+public seating damaged,"public_infrastructure, parks_recreation, public_transport",3
+broken bus shelter,"public_infrastructure, public_transport",2
+damaged bus shelter,"public_infrastructure, public_transport",2
+bus shelter roof damaged,"public_infrastructure, public_transport",2
+bus shelter leaking,"public_infrastructure, public_transport",2
+bus shelter glass broken,"public_infrastructure, public_transport",2
+public toilet blocked,"public_infrastructure, public_health",2
+public toilet dirty,"public_infrastructure, public_health",2
+public toilet maintenance,"public_infrastructure, public_health",2
+park fence damaged,"public_infrastructure, parks_recreation",2
+park gate damaged,"public_infrastructure, parks_recreation",2
+broken information board,"public_infrastructure, government_property",2
+public notice board damaged,"public_infrastructure, government_property",2
+broken drinking fountain,"public_infrastructure, parks_recreation",2
+vehicle blocking bus stop,"traffic, public_transport",2
+illegal parking at bus stop,"traffic, public_transport",2
+park cleanliness issue,"environment, parks_recreation",2
+damaged waiting bench,"government_property, public_transport",2
