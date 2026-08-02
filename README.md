@@ -179,7 +179,10 @@ npm run dev
 ## Start NLP Service
 
 ```bash
-python app.py
+cd nlp_pipeline
+.venv\Scripts\activate
+uvicorn src.api.main:app --port 8001
+
 ```
 
 ---
