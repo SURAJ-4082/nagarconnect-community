@@ -215,17 +215,7 @@ NEXT_PUBLIC_SERVER_URI=
 
 ---
 
-# Contributors
 
-| Name | Responsibility |
-|------|----------------|
-| Suraj Kumar Chaudhary | Project Lead, Backend Developer , Nlp Engineer |
-| Binil Shrestha | Frontend Development |
-| Kunti Sarki | Frontend & Analytics |
-| Supriya Tandukar | NLP Integration, Priority Matching & Routes |
-| Prerit Dhakal | Security |
-
----
 
 # Repository Branches
 
